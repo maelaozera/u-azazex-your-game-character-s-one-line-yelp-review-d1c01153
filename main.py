@@ -6,13 +6,13 @@ import os
 def build_review():
     rating = "★☆☆☆☆"
     opener = "As your knight, I died to that same rolling boulder 14 times"
-    habit = "while you checked your phone and called it 'strategy.'"
+    player_habit = "while you checked your phone and called it 'strategy.'"
     closer = (
         "My sword arm aches, my soul is a loading screen. "
         "Would not respawn."
     )
-    parts = [rating, "—", opener, habit, closer]
-    return " ".join(parts)
+    review_parts = [rating, "—", opener, player_habit, closer]
+    return " ".join(review_parts)
 
 
 def write_entry(text):
